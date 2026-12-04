@@ -1,0 +1,22 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data & knowledge base artifacts
+data/
+*.db
+*.sqlite
+*.log
+*.pdf
+*.zip
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.pytest_cache/
